@@ -138,7 +138,7 @@ function StudentDashboard({
       number: "04",
       icon: Sparkles,
       category: "AI COMPANION",
-      title: "Hermes AI",
+      title: "Inner Space",
       description:
         "Mulai percakapan dengan teman AI ketika kamu membutuhkan ruang untuk bercerita.",
       actionLabel: "Mulai bercerita",
